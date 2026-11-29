@@ -1,10 +1,10 @@
 {
-  "version_code": 20002511,
-  "version_name": "1.28.274",
-  "apk_url": "https://aka.doubaocdn.com/s/fz58IdGE7I",
-  "size": 32148988,
-  "sha256": "38daf0356c4b43143ff222e2988dd5dad5488128b77b8e62cadd18b13a1fb34e",
+  "version_code": 20002512,
+  "version_name": "1.28.275",
+  "apk_url": "https://aka.doubaocdn.com/s/a1P777cNhi",
+  "size": 32165372,
+  "sha256": "4bbadd0645a7b6991787c94550d0dfcd4a20fa485182e299f07c765cc7b319f4",
   "md5": "",
   "force": false,
-  "note": "1.28.274：关于页检测升级 + 冷启动自动检测；修复关于页 VerifyError 崩溃；安装优先 su/pm/PackageInstaller 静默，失败回落系统安装器"
+  "note": "1.28.275：应用中心与手势相关改动全部回退到初始版本（还原桌面分页、应用中心、触摸/分屏手势原实现），保留关于页检测升级与自升级通道"
 }
