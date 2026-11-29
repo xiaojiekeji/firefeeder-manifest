@@ -1,10 +1,10 @@
 {
-  "version_code": 20002513,
-  "version_name": "1.28.276",
-  "apk_url": "https://aka.doubaocdn.com/s/LD4SgRS9IJ",
-  "size": 32165372,
-  "sha256": "39e58b1afaf5c521776927b20921607ce721acc483d1cc2917381e8378c62a92",
+  "version_code": 20002517,
+  "version_name": "1.28.280",
+  "apk_url": "https://aka.doubaocdn.com/s/jkpAOz7ucO",
+  "size": 32169468,
+  "sha256": "f3cfdbf0e52b04d6914c4af045cc733181ae8f068bb8bd36d4ebfd0efeb4c7f1",
   "md5": "",
   "force": false,
-  "note": "1.28.276：修复壁纸首页「歌词」投屏卡不显示——解除 CarSettings.f() 的歌词主题方案门控（恒为真），歌词卡与地图卡并排显示，点击歌词卡不再提示去设置里改方案"
+  "note": "1.28.280：设置 › 桌面与分屏 › 自定义应用列表改为全部应用（含系统应用）勾选面板，每行显示图标；勾选=不在应用中心显示，取消勾选=重新显示；全部应用页长按隐藏的项目自动呈勾选态；应用列表与图标缓存在本地，只在版本变化或点「刷新列表」时重新扫描"
 }
