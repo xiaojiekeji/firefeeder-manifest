@@ -1,10 +1,10 @@
 {
-  "version_code": 20002517,
-  "version_name": "1.28.280",
-  "apk_url": "https://aka.doubaocdn.com/s/jkpAOz7ucO",
+  "version_code": 20002518,
+  "version_name": "1.28.281",
+  "apk_url": "https://aka.doubaocdn.com/s/mlfoZZACAd",
   "size": 32169468,
-  "sha256": "f3cfdbf0e52b04d6914c4af045cc733181ae8f068bb8bd36d4ebfd0efeb4c7f1",
+  "sha256": "8de5e31391529b6acde7804369e3be163111ba99fe70172992eca6c387c4dc72",
   "md5": "",
   "force": false,
-  "note": "1.28.280：设置 › 桌面与分屏 › 自定义应用列表改为全部应用（含系统应用）勾选面板，每行显示图标；勾选=不在应用中心显示，取消勾选=重新显示；全部应用页长按隐藏的项目自动呈勾选态；应用列表与图标缓存在本地，只在版本变化或点「刷新列表」时重新扫描"
+  "note": "1.28.281：应用图标缓存的开机预加载改为启动后60秒、后台线程最低优先级执行，避开开机高峰；打开面板仍走本地缓存，秒开。其余改动同1.28.280（自定义应用列表勾选面板、勾选=不在应用中心显示、刷新列表）"
 }
