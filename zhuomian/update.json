@@ -1,10 +1,10 @@
 {
-  "version_code": 20002510,
-  "version_name": "1.28.273",
-  "apk_url": "https://aka.doubaocdn.com/s/xxXzaRvvHg",
+  "version_code": 20002511,
+  "version_name": "1.28.274",
+  "apk_url": "https://aka.doubaocdn.com/s/fz58IdGE7I",
   "size": 32148988,
-  "sha256": "bf949fa3da1b21269c4d702e0d65b4813c91d808c387d8d625954eee96700157",
+  "sha256": "38daf0356c4b43143ff222e2988dd5dad5488128b77b8e62cadd18b13a1fb34e",
   "md5": "",
   "force": false,
-  "note": "1.28.273：修复关于页 VerifyError 崩溃；关于页「检测升级」按钮可用；冷启动自动检测；安装优先 su/pm/PackageInstaller 静默，失败回落系统安装器"
+  "note": "1.28.274：关于页检测升级 + 冷启动自动检测；修复关于页 VerifyError 崩溃；安装优先 su/pm/PackageInstaller 静默，失败回落系统安装器"
 }
