@@ -1,10 +1,10 @@
 {
-  "version_code": 20002518,
-  "version_name": "1.28.281",
-  "apk_url": "https://aka.doubaocdn.com/s/mlfoZZACAd",
+  "version_code": 20002521,
+  "version_name": "1.28.284",
+  "apk_url": "https://aka.doubaocdn.com/s/jRQ5Rm3M04",
   "size": 32169468,
-  "sha256": "8de5e31391529b6acde7804369e3be163111ba99fe70172992eca6c387c4dc72",
+  "sha256": "909d3ecaa3690ea735940aaf6228baf3557e82808af4d0e4382a69be5ff32300",
   "md5": "",
   "force": false,
-  "note": "1.28.281：应用图标缓存的开机预加载改为启动后60秒、后台线程最低优先级执行，避开开机高峰；打开面板仍走本地缓存，秒开。其余改动同1.28.280（自定义应用列表勾选面板、勾选=不在应用中心显示、刷新列表）"
+  "note": "1.28.284：撤销上一版新增的窗格壳巡检/焦点桥改动，回到干净基线；保留 1.28.281 的自定义应用列表与图标缓存（开机预加载延迟60秒）"
 }
