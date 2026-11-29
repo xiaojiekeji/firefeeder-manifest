@@ -1,10 +1,10 @@
 {
-  "version_code": 20002508,
-  "version_name": "1.28.271",
-  "apk_url": "https://aka.doubaocdn.com/s/bIMsbQFZOC",
+  "version_code": 20002509,
+  "version_name": "1.28.272",
+  "apk_url": "https://aka.doubaocdn.com/s/9xW0CyD5lg",
   "size": 32148988,
-  "sha256": "1329213ef7b893581db59a4a1de7460447414591de82b6b35202ebc4624db295",
+  "sha256": "7ab8d3ad4e7fc6346b79308b9a48be4214d5785ec57ec02cade0d539a93a694c",
   "md5": "",
   "force": false,
-  "note": "自升级通道：关于页检测升级入口；冷启动自动检测；安装优先 su/pm/PackageInstaller 静默，失败回落系统安装器"
+  "note": "自升级通道上线：关于页检测升级入口；冷启动自动检测；安装优先 su/pm/PackageInstaller 静默，失败回落系统安装器"
 }
